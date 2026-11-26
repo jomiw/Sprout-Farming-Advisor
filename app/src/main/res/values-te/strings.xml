@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">Sprout</string>
+    <string name="tab_ask">అడగండి</string>
+    <string name="tab_farm">నా పొలం</string>
+    <string name="tab_settings">సెట్టింగ్స్</string>
+
+    <string name="mic_idle">నొక్కి మీ ప్రశ్న అడగండి</string>
+    <string name="mic_listening">వింటున్నాను… ఆపడానికి నొక్కండి</string>
+    <string name="mic_speaking">చెబుతున్నాను… ఆపడానికి నొక్కండి</string>
+
+    <string name="you_asked">మీరు అడిగింది</string>
+    <string name="answer_source">సమాధానం తీసుకున్న చోటు</string>
+    <string name="say_again">మళ్ళీ చెప్పండి</string>
+    <string name="tts_missing">మీ ఫోన్‌లో ఈ భాషకు గొంతు ఇంకా లేదు. సెట్టింగ్స్ › భాషలు › టెక్స్ట్-టు-స్పీచ్‌లో ఇన్‌స్టాల్ చేయండి.</string>
+
+    <string name="photo">కెమెరా</string>
+    <string name="gallery">గ్యాలరీ</string>
+    <string name="attached_photo">జతచేసిన ఫోటో</string>
+    <string name="photo_attached_hint">ఫోటో జతచేయబడింది. ఇప్పుడు మీ ప్రశ్న అడగండి.</string>
+    <string name="remove_photo">ఫోటో తీసివేయి</string>
+    <string name="type_instead">టైప్ చేయండి</string>
+    <string name="hide_typing">కీబోర్డ్ దాచు</string>
+    <string name="type_question">మీ ప్రశ్న టైప్ చేయండి</string>
+    <string name="send">పంపు</string>
+    <string name="dismiss">సరే</string>
+
+    <string name="my_farm">నా పొలం</string>
+    <string name="right_now">ఇప్పుడు</string>
+    <string name="days_since_sowing">విత్తి %1$d రోజులు</string>
+    <string name="set_sowing_date_hint">మీ పంట, విత్తిన తేదీ చెప్పండి; ప్రతి వారం ఏం చేయాలో నేను చెబుతాను.</string>
+    <string name="about_your_land">మీ పొలం గురించి</string>
+    <string name="your_name">మీ పేరు</string>
+    <string name="district">జిల్లా</string>
+    <string name="main_crop">ప్రధాన పంట</string>
+    <string name="crop_examples">ఉదాహరణ: వరి, పత్తి, వేరుశనగ, టమాటా, చెరకు</string>
+    <string name="land_acres">భూమి (ఎకరాలు)</string>
+    <string name="sowing_date">విత్తిన తేదీ</string>
+    <string name="not_set">నిర్ణయించలేదు</string>
+    <string name="today">ఈ రోజు</string>
+    <string name="weeks_4">4 వారాల క్రితం</string>
+    <string name="weeks_8">8 వారాల క్రితం</string>
+    <string name="save">సేవ్ చేయి</string>
+    <string name="saved">సేవ్ అయింది</string>
+    <string name="reminders_note">సేవ్ చేసిన తరువాత, మీ పంట దశ గురించి వారానికి ఒక గుర్తు వస్తుంది.</string>
+    <string name="whole_season">మొత్తం సీజను</string>
+    <string name="days">రోజులు</string>
+
+    <string name="settings">సెట్టింగ్స్</string>
+    <string name="answer_engine">సమాధానాలు ఎలా తయారవుతాయి</string>
+    <string name="language">భాష</string>
+    <string name="model_ready">భాషా మోడల్ ఇన్‌స్టాల్ అయింది</string>
+    <string name="model_size_mb">ఈ ఫోన్‌లో %1$d MB</string>
+    <string name="where_answers_come_from">సమాధానాలు ఎక్కడి నుండి వస్తాయి</string>
+    <string name="corpus_count">రిఫరెన్స్ పుస్తకంలో %1$d పేరాలు</string>
+    <string name="channel_crop_reminders">పంట గుర్తులు</string>
+
+    <string name="tab_tools">పనిముట్లు</string>
+    <string name="tab_history">చరిత్ర</string>
+    <string name="try_asking">ఇది అడిగి చూడండి</string>
+    <string name="share">పంచు</string>
+    <string name="delete">తొలగించు</string>
+    <string name="clear">తుడిచివేయి</string>
+    <string name="save_answer">ఈ సమాధానం దాచు</string>
+    <string name="history_empty">ఇంకా ఏమీ లేదు. మొదటి ప్రశ్న అడగండి, ఇక్కడ ఉంచబడుతుంది.</string>
+    <string name="tool_area">భూమి విస్తీర్ణం</string>
+    <string name="tool_seed">కావలసిన విత్తనం</string>
+    <string name="tool_input">వేసే మోతాదు</string>
+    <string name="tool_input_hint">మీ పొలానికి మొత్తం మోతాదు, ఎన్ని సంచులు కొనాలో లెక్కిస్తుంది.</string>
+    <string name="unit_hectares">హెక్టార్లు</string>
+    <string name="unit_cents">సెంట్లు</string>
+    <string name="unit_guntas">గుంటలు</string>
+    <string name="unit_sqm">చదరపు మీటర్లు</string>
+    <string name="seed_rate_per_acre">ఎకరానికి విత్తన మోతాదు (కిలో)</string>
+    <string name="total_seed">మొత్తం విత్తనం</string>
+    <string name="in_quintals">క్వింటాళ్లలో</string>
+    <string name="amount_per_acre">ఎకరానికి మోతాదు (కిలో)</string>
+    <string name="bag_size_kg">సంచి బరువు (కిలో)</string>
+    <string name="total_needed">మొత్తం అవసరం</string>
+    <string name="bags_needed">కావలసిన సంచులు</string>
+    <string name="bags_to_buy">కొనవలసిన సంచులు</string>
+    <string name="text_size">అక్షరాల పరిమాణం</string>
+    <string name="text_size_sample">ఉదయం పొలానికి నీరు పెట్టండి.</string>
+    <string name="model_not_installed">భాషా మోడల్ ఇన్‌స్టాల్ కాలేదు</string>
+    <string name="model_ready_explain">మీ ప్రశ్నకు తగినట్టు సమాధానాలు కొత్తగా తయారవుతాయి.</string>
+    <string name="model_missing_explain">యాప్ తన రిఫరెన్స్ పుస్తకం నుండి సమాధానం ఇస్తుంది. సంభాషణ సమాధానాలకు మోడల్ ఫైలు జోడించండి.</string>
+    <string name="choose_model_file">మోడల్ ఫైలు ఎంచుకోండి</string>
+    <string name="replace_model">మోడల్ ఫైలు మార్చు</string>
+    <string name="import_failed">ఆ ఫైలు చదవలేకపోయాను. .task మోడల్ ఫైలు ఎంచుకోండి.</string>
+    <string name="model_where">కంప్యూటర్‌లో Gemma .task మోడల్ డౌన్‌లోడ్ చేసి, ఈ ఫోన్‌కు కాపీ చేసి, ఇక్కడ ఎంచుకోండి.</string>
+    <string name="content_note">ఇది ప్రదర్శన కోసం రిఫరెన్స్ సమాచారం. మందు మోతాదుకు ఎప్పుడూ లేబుల్ చదవండి.</string>
+
+    <string name="conversation_mode">ముందుకు వెనుకకు సంభాషణ</string>
+    <string name="conversation_mode_explain">నేను మాట్లాడి ముగించాక మళ్ళీ వింటాను; ఏమీ నొక్కకుండా బదులు చెప్పవచ్చు.</string>
+    <string name="model_photo_note">ఫోటో ప్రశ్నలకు Gemma 3n మోడల్ (E2B లేదా E4B) వాడండి. Gemma 3 1B టెక్స్ట్ మాత్రమే.</string>
+    <string name="photos_supported">ఫోటోలు చూడగలదు</string>
+    <string name="photos_not_supported">టెక్స్ట్ మాత్రమే, ఫోటోలు కావు</string>
+
+    <string name="photos_runtime_missing">ఈ యాప్ బిల్డ్‌లో ఫోటో భాగం లేదు — యాప్ మళ్ళీ ఇన్‌స్టాల్ చేయండి</string>
+
+    <string name="api_key_title">ఫోటోల కోసం ఉచిత క్లౌడ్ AI (ఐచ్ఛికం)</string>
+    <string name="api_key_explain">సెట్ చేస్తే ఫోటో ప్రశ్నలు దీని ద్వారా వెళ్తాయి; ఫోన్‌పై బరువైన పని తప్పుతుంది. aistudio.google.com లో ఉచిత key దొరుకుతుంది, కార్డు అవసరం లేదు. ఇంటర్నెట్ కావాలి; వాయిస్, టెక్స్ట్ ఆఫ్‌లైన్‌లోనే పనిచేస్తాయి. Key ఈ ఫోన్‌లోనే ఉంటుంది.</string>
+    <string name="api_key_label">API key</string>
+</resources>

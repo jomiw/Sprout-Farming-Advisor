@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">Sprout</string>
+    <string name="tab_ask">Ask</string>
+    <string name="tab_farm">My farm</string>
+    <string name="tab_settings">Settings</string>
+
+    <string name="mic_idle">Press and ask your question</string>
+    <string name="mic_listening">Listening… press to stop</string>
+    <string name="mic_speaking">Speaking… press to stop</string>
+
+    <string name="you_asked">You asked</string>
+    <string name="answer_source">Answer taken from</string>
+    <string name="say_again">Say it again</string>
+    <string name="tts_missing">Your phone has no voice for this language yet. Install it from Settings › Languages › Text-to-speech.</string>
+
+    <string name="photo">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="attached_photo">Attached photo</string>
+    <string name="photo_attached_hint">Photo attached. Now ask your question.</string>
+    <string name="remove_photo">Remove photo</string>
+    <string name="type_instead">Type instead</string>
+    <string name="hide_typing">Hide keyboard</string>
+    <string name="type_question">Type your question</string>
+    <string name="send">Send</string>
+    <string name="dismiss">Dismiss</string>
+
+    <string name="my_farm">My farm</string>
+    <string name="right_now">Right now</string>
+    <string name="days_since_sowing">%1$d days since sowing</string>
+    <string name="set_sowing_date_hint">Tell me your crop and when you sowed it, and I will tell you what to do each week.</string>
+    <string name="about_your_land">About your land</string>
+    <string name="your_name">Your name</string>
+    <string name="district">District</string>
+    <string name="main_crop">Main crop</string>
+    <string name="crop_examples">For example: rice, cotton, groundnut, tomato, sugarcane</string>
+    <string name="land_acres">Land in acres</string>
+    <string name="sowing_date">Sowing date</string>
+    <string name="not_set">Not set</string>
+    <string name="today">Today</string>
+    <string name="weeks_4">4 weeks ago</string>
+    <string name="weeks_8">8 weeks ago</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="reminders_note">Once saved, you get one reminder a week about your crop stage.</string>
+    <string name="whole_season">The whole season</string>
+    <string name="days">days</string>
+
+    <string name="settings">Settings</string>
+    <string name="answer_engine">How answers are made</string>
+    <string name="language">Language</string>
+    <string name="model_ready">Language model installed</string>
+    <string name="model_size_mb">%1$d MB on this phone</string>
+    <string name="where_answers_come_from">Where answers come from</string>
+    <string name="corpus_count">%1$d passages in the reference book</string>
+    <string name="channel_crop_reminders">Crop reminders</string>
+
+    <string name="tab_tools">Tools</string>
+    <string name="tab_history">History</string>
+    <string name="try_asking">Try asking</string>
+    <string name="share">Share</string>
+    <string name="delete">Delete</string>
+    <string name="clear">Clear</string>
+    <string name="save_answer">Save this answer</string>
+    <string name="history_empty">Nothing yet. Ask your first question and it will be kept here.</string>
+    <string name="tool_area">Land area</string>
+    <string name="tool_seed">Seed needed</string>
+    <string name="tool_input">Input quantity</string>
+    <string name="tool_input_hint">Works out the total for your plot and how many bags to buy.</string>
+    <string name="unit_hectares">Hectares</string>
+    <string name="unit_cents">Cents</string>
+    <string name="unit_guntas">Guntas</string>
+    <string name="unit_sqm">Square metres</string>
+    <string name="seed_rate_per_acre">Seed rate per acre (kg)</string>
+    <string name="total_seed">Total seed</string>
+    <string name="in_quintals">In quintals</string>
+    <string name="amount_per_acre">Amount per acre (kg)</string>
+    <string name="bag_size_kg">Bag size (kg)</string>
+    <string name="total_needed">Total needed</string>
+    <string name="bags_needed">Bags needed</string>
+    <string name="bags_to_buy">Bags to buy</string>
+    <string name="text_size">Text size</string>
+    <string name="text_size_sample">Water the field in the morning.</string>
+    <string name="model_not_installed">Language model not installed</string>
+    <string name="model_ready_explain">Answers are written fresh for your question.</string>
+    <string name="model_missing_explain">The app answers from its reference book. Add a model file for conversational answers.</string>
+    <string name="choose_model_file">Choose a model file</string>
+    <string name="replace_model">Replace the model file</string>
+    <string name="import_failed">That file could not be read. Pick a .task model file.</string>
+    <string name="model_where">Download a Gemma .task model on a computer, copy it to this phone, then pick it here.</string>
+    <string name="content_note">Reference content for demonstration. For chemical doses, always read the product label.</string>
+
+    <string name="conversation_mode">Talk back and forth</string>
+    <string name="conversation_mode_explain">After I finish speaking, I listen again so you can reply without pressing anything.</string>
+    <string name="model_photo_note">For photo questions, use a Gemma 3n model (E2B or E4B). Gemma 3 1B answers text only.</string>
+    <string name="photos_supported">can see photos</string>
+    <string name="photos_not_supported">text only, no photos</string>
+
+    <string name="photos_runtime_missing">photo support missing from this app build — reinstall the app</string>
+
+    <string name="api_key_title">Free cloud AI for photos (optional)</string>
+    <string name="api_key_explain">Photo questions use this when set, which avoids heavy processing on the phone. Get a free key at aistudio.google.com, no card needed. Needs internet; voice and text stay offline. The key stays on this phone.</string>
+    <string name="api_key_label">API key</string>
+</resources>

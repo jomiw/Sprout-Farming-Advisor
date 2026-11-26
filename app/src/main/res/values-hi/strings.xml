@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">Sprout</string>
+    <string name="tab_ask">पूछें</string>
+    <string name="tab_farm">मेरा खेत</string>
+    <string name="tab_settings">सेटिंग्स</string>
+
+    <string name="mic_idle">दबाकर अपना सवाल पूछें</string>
+    <string name="mic_listening">सुन रहा हूँ… रोकने के लिए दबाएं</string>
+    <string name="mic_speaking">बोल रहा हूँ… रोकने के लिए दबाएं</string>
+
+    <string name="you_asked">आपने पूछा</string>
+    <string name="answer_source">उत्तर यहाँ से लिया गया</string>
+    <string name="say_again">फिर से बोलें</string>
+    <string name="tts_missing">आपके फ़ोन में इस भाषा की आवाज़ अभी नहीं है। सेटिंग्स › भाषाएँ › टेक्स्ट-टू-स्पीच में जाकर स्थापित करें।</string>
+
+    <string name="photo">कैमरा</string>
+    <string name="gallery">गैलरी</string>
+    <string name="attached_photo">जोड़ी गई तस्वीर</string>
+    <string name="photo_attached_hint">तस्वीर जुड़ गई। अब अपना सवाल पूछें।</string>
+    <string name="remove_photo">तस्वीर हटाएं</string>
+    <string name="type_instead">टाइप करें</string>
+    <string name="hide_typing">कीबोर्ड छिपाएं</string>
+    <string name="type_question">अपना सवाल लिखें</string>
+    <string name="send">भेजें</string>
+    <string name="dismiss">ठीक है</string>
+
+    <string name="my_farm">मेरा खेत</string>
+    <string name="right_now">अभी</string>
+    <string name="days_since_sowing">बुवाई को %1$d दिन</string>
+    <string name="set_sowing_date_hint">अपनी फसल और बुवाई की तारीख बताइए, फिर मैं हर हफ़्ते बताऊंगा कि क्या करना है।</string>
+    <string name="about_your_land">आपके खेत के बारे में</string>
+    <string name="your_name">आपका नाम</string>
+    <string name="district">जिला</string>
+    <string name="main_crop">मुख्य फसल</string>
+    <string name="crop_examples">उदाहरण: धान, कपास, मूंगफली, टमाटर, गन्ना</string>
+    <string name="land_acres">जमीन (एकड़)</string>
+    <string name="sowing_date">बुवाई की तारीख</string>
+    <string name="not_set">तय नहीं</string>
+    <string name="today">आज</string>
+    <string name="weeks_4">4 हफ़्ते पहले</string>
+    <string name="weeks_8">8 हफ़्ते पहले</string>
+    <string name="save">सहेजें</string>
+    <string name="saved">सहेजा गया</string>
+    <string name="reminders_note">सहेजने के बाद हर हफ़्ते आपकी फसल की अवस्था पर एक याद दिलावा मिलेगा।</string>
+    <string name="whole_season">पूरा मौसम</string>
+    <string name="days">दिन</string>
+
+    <string name="settings">सेटिंग्स</string>
+    <string name="answer_engine">उत्तर कैसे बनते हैं</string>
+    <string name="language">भाषा</string>
+    <string name="model_ready">भाषा मॉडल स्थापित है</string>
+    <string name="model_size_mb">इस फ़ोन पर %1$d MB</string>
+    <string name="where_answers_come_from">उत्तर कहाँ से आते हैं</string>
+    <string name="corpus_count">संदर्भ पुस्तक में %1$d अंश</string>
+    <string name="channel_crop_reminders">फसल याद दिलावे</string>
+
+    <string name="tab_tools">औज़ार</string>
+    <string name="tab_history">इतिहास</string>
+    <string name="try_asking">यह पूछकर देखें</string>
+    <string name="share">साझा करें</string>
+    <string name="delete">हटाएं</string>
+    <string name="clear">साफ़ करें</string>
+    <string name="save_answer">यह उत्तर सहेजें</string>
+    <string name="history_empty">अभी कुछ नहीं। पहला सवाल पूछिए, वह यहाँ रखा जाएगा।</string>
+    <string name="tool_area">ज़मीन का क्षेत्रफल</string>
+    <string name="tool_seed">आवश्यक बीज</string>
+    <string name="tool_input">सामग्री की मात्रा</string>
+    <string name="tool_input_hint">आपके खेत के लिए कुल मात्रा और कितनी बोरी खरीदनी है, बताता है।</string>
+    <string name="unit_hectares">हेक्टेयर</string>
+    <string name="unit_cents">सेंट</string>
+    <string name="unit_guntas">गुंटा</string>
+    <string name="unit_sqm">वर्ग मीटर</string>
+    <string name="seed_rate_per_acre">प्रति एकड़ बीज दर (किलो)</string>
+    <string name="total_seed">कुल बीज</string>
+    <string name="in_quintals">क्विंटल में</string>
+    <string name="amount_per_acre">प्रति एकड़ मात्रा (किलो)</string>
+    <string name="bag_size_kg">बोरी का वज़न (किलो)</string>
+    <string name="total_needed">कुल आवश्यकता</string>
+    <string name="bags_needed">आवश्यक बोरियाँ</string>
+    <string name="bags_to_buy">खरीदने की बोरियाँ</string>
+    <string name="text_size">अक्षर का आकार</string>
+    <string name="text_size_sample">सुबह खेत की सिंचाई करें।</string>
+    <string name="model_not_installed">भाषा मॉडल स्थापित नहीं है</string>
+    <string name="model_ready_explain">आपके सवाल के अनुसार उत्तर नए सिरे से बनते हैं।</string>
+    <string name="model_missing_explain">ऐप अपनी संदर्भ पुस्तक से उत्तर देता है। बातचीत जैसे उत्तर के लिए मॉडल फ़ाइल जोड़ें।</string>
+    <string name="choose_model_file">मॉडल फ़ाइल चुनें</string>
+    <string name="replace_model">मॉडल फ़ाइल बदलें</string>
+    <string name="import_failed">वह फ़ाइल पढ़ी नहीं जा सकी। कोई .task मॉडल फ़ाइल चुनें।</string>
+    <string name="model_where">कंप्यूटर पर Gemma .task मॉडल डाउनलोड करें, इस फ़ोन में कॉपी करें, फिर यहाँ चुनें।</string>
+    <string name="content_note">यह प्रदर्शन के लिए संदर्भ सामग्री है। दवा की मात्रा के लिए हमेशा लेबल पढ़ें।</string>
+
+    <string name="conversation_mode">आगे-पीछे बातचीत</string>
+    <string name="conversation_mode_explain">मेरे बोलने के बाद मैं फिर सुनता हूँ; बिना कुछ दबाए जवाब दे सकते हैं।</string>
+    <string name="model_photo_note">तस्वीर के सवालों के लिए Gemma 3n मॉडल (E2B या E4B) लें। Gemma 3 1B सिर्फ़ टेक्स्ट के लिए है।</string>
+    <string name="photos_supported">तस्वीरें देख सकता है</string>
+    <string name="photos_not_supported">सिर्फ़ टेक्स्ट, तस्वीरें नहीं</string>
+
+    <string name="photos_runtime_missing">इस ऐप बिल्ड में फोटो वाला हिस्सा नहीं है — ऐप दोबारा इंस्टॉल करें</string>
+
+    <string name="api_key_title">तस्वीरों के लिए मुफ़्त क्लाउड AI (वैकल्पिक)</string>
+    <string name="api_key_explain">सेट करने पर तस्वीर के सवाल इसी से जाते हैं, जिससे फ़ोन पर भारी प्रोसेसिंग नहीं होती। aistudio.google.com पर मुफ़्त key मिलती है, कार्ड नहीं चाहिए। इंटरनेट चाहिए; आवाज़ और टेक्स्ट ऑफ़लाइन चलते हैं। Key इसी फ़ोन में रहती है।</string>
+    <string name="api_key_label">API key</string>
+</resources>
